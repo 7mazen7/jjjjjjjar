@@ -1,0 +1,316 @@
+{
+  "image": "docs/reference-screenshots/screen-04.jpeg",
+  "image_size": {
+    "width": 1118,
+    "height": 1536
+  },
+  "detector": "bright-card-components-v1",
+  "detected_face_regions": 12,
+  "stacks": [
+    {
+      "bbox": {
+        "x": 38,
+        "y": 536,
+        "width": 140,
+        "height": 777
+      },
+      "card_face_regions": [
+        {
+          "x": 38,
+          "y": 536,
+          "width": 140,
+          "height": 202
+        },
+        {
+          "x": 41,
+          "y": 785,
+          "width": 136,
+          "height": 528
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 190,
+        "y": 536,
+        "width": 137,
+        "height": 637
+      },
+      "card_face_regions": [
+        {
+          "x": 190,
+          "y": 536,
+          "width": 137,
+          "height": 202
+        },
+        {
+          "x": 190,
+          "y": 785,
+          "width": 137,
+          "height": 388
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 337,
+        "y": 536,
+        "width": 140,
+        "height": 497
+      },
+      "card_face_regions": [
+        {
+          "x": 337,
+          "y": 536,
+          "width": 140,
+          "height": 202
+        },
+        {
+          "x": 337,
+          "y": 785,
+          "width": 139,
+          "height": 248
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 486,
+        "y": 536,
+        "width": 140,
+        "height": 565
+      },
+      "card_face_regions": [
+        {
+          "x": 486,
+          "y": 536,
+          "width": 140,
+          "height": 203
+        },
+        {
+          "x": 487,
+          "y": 787,
+          "width": 139,
+          "height": 314
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 636,
+        "y": 536,
+        "width": 287,
+        "height": 744
+      },
+      "card_face_regions": [
+        {
+          "x": 692,
+          "y": 536,
+          "width": 231,
+          "height": 202
+        },
+        {
+          "x": 636,
+          "y": 787,
+          "width": 139,
+          "height": 493
+        },
+        {
+          "x": 786,
+          "y": 787,
+          "width": 136,
+          "height": 285
+        }
+      ],
+      "visible_region_count": 3
+    },
+    {
+      "bbox": {
+        "x": 962,
+        "y": 46,
+        "width": 103,
+        "height": 106
+      },
+      "card_face_regions": [
+        {
+          "x": 962,
+          "y": 46,
+          "width": 103,
+          "height": 106
+        }
+      ],
+      "visible_region_count": 1
+    }
+  ],
+  "tableau_candidates": [
+    {
+      "bbox": {
+        "x": 38,
+        "y": 536,
+        "width": 140,
+        "height": 777
+      },
+      "card_face_regions": [
+        {
+          "x": 38,
+          "y": 536,
+          "width": 140,
+          "height": 202
+        },
+        {
+          "x": 41,
+          "y": 785,
+          "width": 136,
+          "height": 528
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 190,
+        "y": 536,
+        "width": 137,
+        "height": 637
+      },
+      "card_face_regions": [
+        {
+          "x": 190,
+          "y": 536,
+          "width": 137,
+          "height": 202
+        },
+        {
+          "x": 190,
+          "y": 785,
+          "width": 137,
+          "height": 388
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 337,
+        "y": 536,
+        "width": 140,
+        "height": 497
+      },
+      "card_face_regions": [
+        {
+          "x": 337,
+          "y": 536,
+          "width": 140,
+          "height": 202
+        },
+        {
+          "x": 337,
+          "y": 785,
+          "width": 139,
+          "height": 248
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 486,
+        "y": 536,
+        "width": 140,
+        "height": 565
+      },
+      "card_face_regions": [
+        {
+          "x": 486,
+          "y": 536,
+          "width": 140,
+          "height": 203
+        },
+        {
+          "x": 487,
+          "y": 787,
+          "width": 139,
+          "height": 314
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 636,
+        "y": 536,
+        "width": 287,
+        "height": 744
+      },
+      "card_face_regions": [
+        {
+          "x": 692,
+          "y": 536,
+          "width": 231,
+          "height": 202
+        },
+        {
+          "x": 636,
+          "y": 787,
+          "width": 139,
+          "height": 493
+        },
+        {
+          "x": 786,
+          "y": 787,
+          "width": 136,
+          "height": 285
+        }
+      ],
+      "visible_region_count": 3
+    }
+  ],
+  "normalized_stacks": [
+    {
+      "x": 0.03399,
+      "y": 0.34896,
+      "width": 0.12522,
+      "height": 0.50586
+    },
+    {
+      "x": 0.16995,
+      "y": 0.34896,
+      "width": 0.12254,
+      "height": 0.41471
+    },
+    {
+      "x": 0.30143,
+      "y": 0.34896,
+      "width": 0.12522,
+      "height": 0.32357
+    },
+    {
+      "x": 0.4347,
+      "y": 0.34896,
+      "width": 0.12522,
+      "height": 0.36784
+    },
+    {
+      "x": 0.56887,
+      "y": 0.34896,
+      "width": 0.25671,
+      "height": 0.48438
+    },
+    {
+      "x": 0.86047,
+      "y": 0.02995,
+      "width": 0.09213,
+      "height": 0.06901
+    }
+  ],
+  "limitations": [
+    "Experimental geometry only; rank and suit are not recognized.",
+    "Face-down cards are not detected as card faces.",
+    "Stack grouping and tableau classification are heuristic.",
+    "Validate against manually labelled screenshots before auto-play."
+  ]
+}

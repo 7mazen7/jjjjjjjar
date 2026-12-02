@@ -1,0 +1,113 @@
+{
+  "image": "docs/reference-screenshots/screen-02.jpg",
+  "image_size": {
+    "width": 934,
+    "height": 1536
+  },
+  "detector": "bright-card-components-v1",
+  "detected_face_regions": 3,
+  "stacks": [
+    {
+      "bbox": {
+        "x": 160,
+        "y": 667,
+        "width": 110,
+        "height": 116
+      },
+      "card_face_regions": [
+        {
+          "x": 160,
+          "y": 667,
+          "width": 110,
+          "height": 116
+        },
+        {
+          "x": 180,
+          "y": 710,
+          "width": 78,
+          "height": 70
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 675,
+        "y": 781,
+        "width": 79,
+        "height": 74
+      },
+      "card_face_regions": [
+        {
+          "x": 675,
+          "y": 781,
+          "width": 79,
+          "height": 74
+        }
+      ],
+      "visible_region_count": 1
+    }
+  ],
+  "tableau_candidates": [
+    {
+      "bbox": {
+        "x": 160,
+        "y": 667,
+        "width": 110,
+        "height": 116
+      },
+      "card_face_regions": [
+        {
+          "x": 160,
+          "y": 667,
+          "width": 110,
+          "height": 116
+        },
+        {
+          "x": 180,
+          "y": 710,
+          "width": 78,
+          "height": 70
+        }
+      ],
+      "visible_region_count": 2
+    },
+    {
+      "bbox": {
+        "x": 675,
+        "y": 781,
+        "width": 79,
+        "height": 74
+      },
+      "card_face_regions": [
+        {
+          "x": 675,
+          "y": 781,
+          "width": 79,
+          "height": 74
+        }
+      ],
+      "visible_region_count": 1
+    }
+  ],
+  "normalized_stacks": [
+    {
+      "x": 0.17131,
+      "y": 0.43424,
+      "width": 0.11777,
+      "height": 0.07552
+    },
+    {
+      "x": 0.7227,
+      "y": 0.50846,
+      "width": 0.08458,
+      "height": 0.04818
+    }
+  ],
+  "limitations": [
+    "Experimental geometry only; rank and suit are not recognized.",
+    "Face-down cards are not detected as card faces.",
+    "Stack grouping and tableau classification are heuristic.",
+    "Validate against manually labelled screenshots before auto-play."
+  ]
+}

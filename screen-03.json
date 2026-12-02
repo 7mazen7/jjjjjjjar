@@ -1,0 +1,101 @@
+{
+  "image": "docs/reference-screenshots/screen-03.jpg",
+  "image_size": {
+    "width": 840,
+    "height": 1536
+  },
+  "detector": "bright-card-components-v1",
+  "detected_face_regions": 2,
+  "stacks": [
+    {
+      "bbox": {
+        "x": 482,
+        "y": 665,
+        "width": 79,
+        "height": 107
+      },
+      "card_face_regions": [
+        {
+          "x": 482,
+          "y": 665,
+          "width": 79,
+          "height": 107
+        }
+      ],
+      "visible_region_count": 1
+    },
+    {
+      "bbox": {
+        "x": 595,
+        "y": 678,
+        "width": 95,
+        "height": 142
+      },
+      "card_face_regions": [
+        {
+          "x": 595,
+          "y": 678,
+          "width": 95,
+          "height": 142
+        }
+      ],
+      "visible_region_count": 1
+    }
+  ],
+  "tableau_candidates": [
+    {
+      "bbox": {
+        "x": 482,
+        "y": 665,
+        "width": 79,
+        "height": 107
+      },
+      "card_face_regions": [
+        {
+          "x": 482,
+          "y": 665,
+          "width": 79,
+          "height": 107
+        }
+      ],
+      "visible_region_count": 1
+    },
+    {
+      "bbox": {
+        "x": 595,
+        "y": 678,
+        "width": 95,
+        "height": 142
+      },
+      "card_face_regions": [
+        {
+          "x": 595,
+          "y": 678,
+          "width": 95,
+          "height": 142
+        }
+      ],
+      "visible_region_count": 1
+    }
+  ],
+  "normalized_stacks": [
+    {
+      "x": 0.57381,
+      "y": 0.43294,
+      "width": 0.09405,
+      "height": 0.06966
+    },
+    {
+      "x": 0.70833,
+      "y": 0.44141,
+      "width": 0.1131,
+      "height": 0.09245
+    }
+  ],
+  "limitations": [
+    "Experimental geometry only; rank and suit are not recognized.",
+    "Face-down cards are not detected as card faces.",
+    "Stack grouping and tableau classification are heuristic.",
+    "Validate against manually labelled screenshots before auto-play."
+  ]
+}
